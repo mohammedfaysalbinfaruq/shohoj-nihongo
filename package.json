@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Shohoj Nihongo (সহজ日本語) — free, mobile-first Japanese learning app for Bengali speakers.",
   "engines": {
-    "node": ">=22"
+    "node": ">=20.19"
   },
   "scripts": {
     "dev": "vite",
