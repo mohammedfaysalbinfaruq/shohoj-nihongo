@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Shohoj Nihongo">
+  <rect width="512" height="512" rx="116" fill="#C0392B" />
+  <rect x="178" y="132" width="156" height="248" rx="16" fill="none" stroke="#FDF6F0" stroke-width="24" />
+  <path d="M178 256h156" stroke="#FDF6F0" stroke-width="24" stroke-linecap="round" />
+</svg>

@@ -576,6 +576,23 @@ ol {
   font-weight: 600;
 }
 
+@media (max-width: 560px) {
+  .date-chip {
+    display: none;
+  }
+}
+
+.course__body,
+.course__title,
+.course__meta {
+  display: flex;
+}
+
+.course__body {
+  flex-direction: column;
+  gap: 2px;
+}
+
 /* --------------------------------------------------------------- dashboard */
 
 .dash-grid {
@@ -874,6 +891,7 @@ ol {
 }
 
 .plan-item__title {
+  display: block;
   font-size: 13.5px;
   font-weight: 500;
   color: var(--ink);
