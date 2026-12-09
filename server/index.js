@@ -12,8 +12,12 @@ const PORT = Number(process.env.PORT) || 3000
 
 app.disable('x-powered-by')
 
+// Health contract: `ok` is the conventional boolean probe flag, `status` the
+// human-readable state. Shohoj Nihongo has no accounts and no paid tier, so the
+// response states that explicitly for anything inspecting the app.
 app.get('/api/health', (_req, res) => {
   res.json({
+    ok: true,
     status: 'ok',
     app: 'shohoj-nihongo',
     version: '0.1.0',
