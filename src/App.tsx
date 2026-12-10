@@ -4,6 +4,7 @@ import { Dashboard } from './pages/Dashboard'
 import { Learn } from './pages/Learn'
 import { Practice } from './pages/Practice'
 import { Library } from './pages/Library'
+import { Reader } from './pages/Reader'
 import { Progress } from './pages/Progress'
 
 function NotFound() {
@@ -33,6 +34,7 @@ export default function App() {
         <Route path="learn" element={<Learn />} />
         <Route path="practice" element={<Practice />} />
         <Route path="library" element={<Library />} />
+        <Route path="library/book/:bookId" element={<Reader />} />
         <Route path="progress" element={<Progress />} />
         <Route path="*" element={<NotFound />} />
       </Route>

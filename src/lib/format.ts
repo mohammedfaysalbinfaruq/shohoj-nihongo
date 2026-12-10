@@ -50,3 +50,32 @@ export function pct(part: number, whole: number): number {
   if (whole <= 0) return 0
   return Math.max(0, Math.min(100, Math.round((part / whole) * 100)))
 }
+
+/** e.g. "২.৪ MB" — file size with Bengali digits. */
+export function bnFileSize(bytes: number): string {
+  if (!Number.isFinite(bytes) || bytes <= 0) return '০ B'
+  const units = ['B', 'KB', 'MB', 'GB']
+  let value = bytes
+  let unit = 0
+  while (value >= 1024 && unit < units.length - 1) {
+    value /= 1024
+    unit += 1
+  }
+  const rounded = unit === 0 ? Math.round(value) : Math.round(value * 10) / 10
+  const text = unit === 0 ? String(rounded) : rounded.toFixed(1).replace(/\.0$/, '')
+  return `${bn(text)} ${units[unit]}`
+}
+
+/** e.g. "৯ ডিসেম্বর ২০২৬, ১৭:২০" */
+export function bnDateTime(timestamp: number): string {
+  const date = new Date(timestamp)
+  const hours = bn(String(date.getHours()).padStart(2, '0'))
+  const minutes = bn(String(date.getMinutes()).padStart(2, '0'))
+  return `${bn(date.getDate())} ${BN_MONTHS[date.getMonth()]} ${bn(date.getFullYear())}, ${hours}:${minutes}`
+}
+
+/** Short date without the time, e.g. "৯ ডিসেম্বর ২০২৬". */
+export function bnDateShort(timestamp: number): string {
+  const date = new Date(timestamp)
+  return `${bn(date.getDate())} ${BN_MONTHS[date.getMonth()]} ${bn(date.getFullYear())}`
+}
