@@ -51,6 +51,11 @@ export function pct(part: number, whole: number): number {
   return Math.max(0, Math.min(100, Math.round((part / whole) * 100)))
 }
 
+/** Convert Bengali digits in a string back to Latin digits, for parsing input. */
+export function toLatinDigits(value: string): string {
+  return value.replace(/[০-৯]/g, (digit) => String(BN_DIGITS.indexOf(digit)))
+}
+
 /** e.g. "২.৪ MB" — file size with Bengali digits. */
 export function bnFileSize(bytes: number): string {
   if (!Number.isFinite(bytes) || bytes <= 0) return '০ B'
