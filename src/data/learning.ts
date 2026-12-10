@@ -236,59 +236,6 @@ export const practiceModes: PracticeMode[] = [
   },
 ]
 
-export interface ShelfItem {
-  id: string
-  jp: string
-  title: string
-  desc: string
-  count: string
-}
-
-export const libraryShelves: ShelfItem[] = [
-  {
-    id: 'kana-chart',
-    jp: '五十音図',
-    title: 'কানা চার্ট',
-    desc: 'হিরাগানা ও কাতাকানার সম্পূর্ণ তালিকা।',
-    count: '৯২ অক্ষর',
-  },
-  {
-    id: 'vocab-n5',
-    jp: '単語帳',
-    title: 'N5 শব্দভাণ্ডার',
-    desc: 'প্রথম ধাপের প্রয়োজনীয় শব্দ, বাংলা অর্থসহ।',
-    count: '৪২০ শব্দ',
-  },
-  {
-    id: 'phrases',
-    jp: '会話',
-    title: 'দৈনন্দিন বাক্য',
-    desc: 'দোকান, স্টেশন ও পরিচয়ের সহজ বাক্য।',
-    count: '৮০ বাক্য',
-  },
-  {
-    id: 'grammar-notes',
-    jp: '文法',
-    title: 'ব্যাকরণ নোট',
-    desc: 'সংক্ষিপ্ত ব্যাখ্যা ও উদাহরণ।',
-    count: '২৪ নোট',
-  },
-  {
-    id: 'kanji-n5',
-    jp: '漢字',
-    title: 'N5 কাঞ্জি',
-    desc: 'অর্থ, পড়া ও লেখার ক্রম।',
-    count: '১০৩ কাঞ্জি',
-  },
-  {
-    id: 'readings',
-    jp: '読解',
-    title: 'পঠন অনুশীলন',
-    desc: 'ছোট ছোট অনুচ্ছেদ ও প্রশ্ন।',
-    count: '৩০টি পাঠ',
-  },
-]
-
 export const progressStats = [
   { label: 'মোট মিনিট', value: learner.totalMinutes, suffix: 'মি' },
   { label: 'শেখা শব্দ', value: learner.wordsLearned, suffix: 'টি' },
